@@ -1,0 +1,5 @@
+geography,population,communities_in_telling_graph,note
+compact,8/16/32,1,single community
+dispersed,8,2,partitions follow home clusters
+dispersed,16,2,
+dispersed,32,3-4,larger memberships unstable

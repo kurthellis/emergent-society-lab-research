@@ -1,0 +1,5 @@
+regime,mean_food,gini,failed_admissions,hunger_days_per_villager,gifts,work_hours,waiting,mean_trust
+abundant,35.24,0.3296,0.1709,0,5286,3.053,0.04155,0.2739
+moderate,25.08,0.384,0.3096,0,5336,2.385,0.06665,0.2693
+tight,12.13,0.4947,0.4647,0,5131,1.873,0.1018,0.268
+severe,0.8389,0.6374,0.8241,31.78,838.2,1.287,0.3776,0.2812

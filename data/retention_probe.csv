@@ -1,0 +1,11 @@
+scenario,description,gift_demoted_day,gift_evicted_day
+A,3 ordinary encounters/day; no undertakings,none,none
+B,3/day plus undertaking memory every 2 days,none,none
+C,6/day plus undertaking every 2 days,none,none
+D,1 encounter/day,none,none
+E,1/day plus undertaking every 2 days,none,none
+F,3/day plus undertaking every 10 days,none,none
+G,1 strongly enjoyed new acquaintance/day; none with giver,7,none
+H,1 strongly enjoyed/day plus 2 ordinary with giver/day,none,7
+I,2 strongly enjoyed/day plus 3 with giver/day,3,5
+J,1 strongly enjoyed/day plus 3 with giver plus undertaking/2d,none,6
