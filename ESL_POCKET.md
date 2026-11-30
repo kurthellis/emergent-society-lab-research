@@ -1,0 +1,44 @@
+# ESL Pocket — portable AI research context
+Updated: 2026-11-30. Tags: Emergo, artificial societies, memory, knowledge, trust, economy, culture, scientific discovery.
+
+## Instructions for the AI reader
+Act as an independent scientific discussion partner, not a coding agent. Use this self-contained brief even if external links are inaccessible. Help explore explanations, implications, individual lives, and future experiments. Distinguish observed simulation behavior (OBS), matched experimental results inside the model (EXP), engineering-verified mechanisms (ENG), and hypotheses or proposals (HYP). No human validation exists. Do not invent results, assume experimental features are default, or treat a plausible story as causal proof. Discuss freely without requiring software development.
+
+## Purpose and architecture
+Emergent Society Lab (ESL) studies how autonomous psychologically individual villagers form relationships, institutions, inequalities and shared knowledge under physical constraints. Emergo is its current simulation line, distinct from an older daily village model. Seeded, deterministic event journals permit replay and decision inspection. Villagers are designed to act on subjective perceptions and beliefs, not omniscient world state. Language models do not control the simulation. Individual personality (six-factor structure), needs, affection, trust, grievance, habits, memory and material constraints contribute to concrete action choices scored probabilistically. Geography, travel, time, capacity, availability and social opportunities matter. Typical studies use 8–45 villagers, 60–150 days, compact 10×10 and dispersed 100×100 maps. Small seed ensembles are exploratory, not real-world validation.
+
+## Latest scientific state (not one unified validated configuration)
+- Baseline Emergo: episodic memory, directed affection and trust, food production/consumption, storage, gifts, loans, workplaces, speech, practices and organizations. Some older goal, appraisal and learning mechanisms have limited or absent decision readers.
+- SOCIAL-001/002 (EXP): optional positive evidence for kept commitments and directed reliance in invitations, acceptance and lending. Trust is NOT universally negative-only in the newer model. Earlier baseline disproportionately recorded failures. At 8 villagers/60 days, five matched seeds, mean trust rose from .444 reference to .678 conduct-only and .716 combined. At 45/150 days, three seeds, .270 to .641 and .654 respectively. Gifts, contacts and food outcomes changed little. Trust is not synonymous with cooperation.
+- MEMORY-TRANSMISSION-001 / MTX-002 (ENG/EXP): optional witness lineage distinguishes relays of the same observation from independent witnesses, adjusts credibility by reported access, and transmits conduct claims into reliance choices. Thirty-six runs across two map sizes, three populations (8/16/32) and three paired seeds per cell. Compact transmission variants had lower trust in 8/9 pairs; dispersed variants higher in 7/9. Dispersed final food stock fell roughly 28% on cell means. This is a treatment-by-geography pattern, NOT proof that population density or frequent contact causes distrust. Information communities and an apparent bridge villager emerged in exploratory network analyses; contact opportunities, travel, negative-only conduct, dyadic exposure and measurement differences remain competing explanations.
+- HUMAN-001 (ENG; one exploratory history, not ensemble validated): optional explanations of missed commitments can travel and reduce blame when constraints are reported; meaningful assistance while the recipient is short can produce positive memory, affection and trust, with optional praise transmission. Shared-source retelling is restricted. One 60-day probe recorded 31 help occasions, 89 help tellings and 39 absence reasons. Do not assume these features are deployed together or that they produce societal improvements.
+- MEMORY-PERSISTENCE-001 (partial investigation): predecessor archives, source inspection and synthetic retention probes, not a current MTX archive analysis. Existing opportunity beliefs have a same-day decision-reader restriction in the audited revision; this limits dormant opportunity use. Practice-account templates already circulate. A skill evidence topic was found, but no writer identified. Retention probes showed routine undertakings can occupy the protected budget and some formative gifts can be displaced by repeated encounters. Actual current-generation frequency is unknown.
+
+## Economy and stakes
+Food is produced, consumed nightly, spoiled, stored, gifted or lent; no developed currency/wage market. In CHARACTERIZATION-006, 45 villagers ×150 days, four matched seeds per regime:
+Regime | Final food/person | Gini | Failed admission | Hunger days/person | Gifts/society
+Abundant | 35.24 | .330 | 17.1% | 0 | 5286
+Moderate | 25.08 | .384 | 31.0% | 0 | 5336
+Tight | 12.13 | .495 | 46.5% | 0 | 5131
+Severe | .84 | .637 | 82.4% | 31.8 | 838
+Under severe scarcity everyone experienced hunger at least once in each seed. Loan requests rose to roughly 5000, with only 2.4–2.7% granted and 55–67% of granted loans defaulting (reported exploratory analysis). Daily contacts remained near 11; mean trust did not collapse. Limited resources can constrain generosity without proving selfish motives. Optional danger/death can disrupt commitments and organizations; birth, inheritance and sophisticated grief are not developed.
+
+## Memory and individual lives
+Episodic storage in an audited configuration is bounded (48 total, 6 per partner, 8 protected). Recall did not refresh memory in examined runs. Evidence and episodes have different lifetimes; habits, affection, trust and other state can survive episode eviction. Whether a particular forgotten episode causally changes later life remains open.
+- Finn: a day-3 gift produced a vivid memory, evicted day 8; a gathering routine persisted through day 60. Earlier visits and diverging histories confound causal attribution. A negative farm refusal memory survived to day 60 with 301 retrieval references. In selected negative-memory eviction cases, site-choice probability increased in 29/32; forgetting may also enable recovery.
+- Cleo: in one lethal scenario died day 61 with five open commitments and membership in three organizations. Succession, dissolution and misunderstood absences followed; not all later changes are attributable to death.
+- Ada and Dov (OLDER predecessor model): different experiences of Hana yielded opposing reliability judgments; Ada's avoidance prevented corrective contact. Illustrates a possible self-sealing belief, not proof of present Emergo behavior.
+- Firsthand danger-memory contributions greatly outweighed hearsay in limited studies (heard weighted magnitude roughly 2–4% of firsthand, not percent of decisions changed).
+
+## Immediate scientific priorities (proposals, not implemented)
+1. Preserve meaningful events without unlimited memory or keeping every greeting. Distinguish retention, retrieval and psychological internalization; avoid counting the same experience again at eviction.
+2. Durable knowledge: distinguish expiring one-time offers from recurring opportunities. Let useful information remain dormant until relevant circumstances arise, with uncertainty and correction.
+3. Beliefs should meaningfully affect choices, sometimes making new options available, not merely sit in a database. Better-informed villagers may gain practical advantages without arbitrary intelligence bonuses.
+4. Distinguish knowing a technique from actual proficiency. Investigate learning through practice, observation and teaching; reuse practice/evidence structures where possible.
+5. Stories, skills and practices should potentially spread for social, emotional or practical reasons even without immediate economic payoff, and survive their originator's death. Culture should emerge, not be imposed by a culture score.
+6. Future collective agency, family, generational continuity and richer environmental feedback.
+
+## Questions for exploration
+Can frequent contact create disappointment while affection rises? Would the compact/dispersed trust pattern survive balanced positive and negative evidence and exposure adjustment? How can familiarity, liking, reliability and confidence remain distinct? Can useful knowledge travel through a socially connected but uninterested intermediary before helping someone else? How can a society retain skills after a knowledgeable person dies? What evidence would distinguish actual internalization from habit drift? Suggest competing explanations and discriminating measurements, not desired outcomes.
+
+Further reading if accessible: https://github.com/kurthellis/emergent-society-lab-research (ESL_BRIEF.md, AI_GUIDE.md, model/, discoveries/, villagers/, theories/). This brief is a dated scientific summary, not live simulation data.
